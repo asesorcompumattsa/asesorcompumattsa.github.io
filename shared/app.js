@@ -38,7 +38,7 @@ var SHEET_NAME      = "CSGG";
 var API_KEY         = "AIzaSyArcHqRNfyFlOhetUofr8mNOwgGpZz2Kkc";
 
 /* Evento general de Compumatt: se cambia una sola vez para todos los vendedores. */
-var EVENTO_ACTIVO  = true;  // Cambia a false para ocultar el banner
+var EVENTO_ACTIVO  = false;  // Cambia a false para ocultar el banner
 var EVENTO_TITULO  = "Feria Tecnológica Compumatt";
 var EVENTO_FECHAS  = "Del 23 al 28 de noviembre de 2026";
 var EVENTO_INICIO  = "2026-11-23T00:00:00-06:00";
