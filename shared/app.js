@@ -50,7 +50,7 @@ var SHEET_URL = "https://docs.google.com/spreadsheets/d/" + SPREADSHEET_ID
 var SERVICES_SHEET_NAME = "SERVICIOS_TECNICOS";
 var SERVICES_SHEET_URL = "https://docs.google.com/spreadsheets/d/" + SPREADSHEET_ID
   + "/gviz/tq?tqx=out:json&sheet=" + encodeURIComponent(SERVICES_SHEET_NAME);
-var TALLER_WA = (typeof NOMBRE !== "undefined" && (NOMBRE === "Ayling" || NOMBRE === "Luis")) ? "50576045180" : "50582493098";
+var TALLER_WA = (typeof NOMBRE !== "undefined" && (NOMBRE === "Ayling")) ? "50576045180" : "50582493098";
 
 /* ──────────────────────────────────────────────────────────────────
    3) ESTADÍSTICAS INDEPENDIENTES — Google Analytics 4
