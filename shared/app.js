@@ -227,30 +227,6 @@ document.addEventListener("DOMContentLoaded", function(){
     if(sp) sp.style.display = "none";
   }
 
-  function mostrarPromoBlackFriday(){
-    var promo=document.getElementById("blackFridayOverlay");
-    if(!promo) return;
-    promo.classList.add("show");
-    promo.setAttribute("aria-hidden","false");
-    var close=document.getElementById("blackFridayClose");
-    if(close) setTimeout(function(){close.focus();},80);
-    medir("ver_promocion_black_friday", {campana:"Tech-Evolution 2026"});
-  }
-  function cerrarPromoBlackFriday(){
-    var promo=document.getElementById("blackFridayOverlay");
-    if(!promo) return;
-    promo.classList.remove("show");
-    promo.setAttribute("aria-hidden","true");
-  }
-  var promoOverlay=document.getElementById("blackFridayOverlay");
-  var promoClose=document.getElementById("blackFridayClose");
-  if(promoClose) promoClose.onclick=function(){ cerrarPromoBlackFriday(); };
-  if(promoOverlay) promoOverlay.onclick=function(e){ if(e.target===promoOverlay) cerrarPromoBlackFriday(); };
-  document.addEventListener("keydown",function(e){ if(e.key==="Escape") cerrarPromoBlackFriday(); });
-
-  // La promoción aparece al iniciar la tarjeta, no al pulsar “Ver catálogo”.
-  setTimeout(mostrarPromoBlackFriday, 350);
-
   if(openCatalog) openCatalog.onclick = function(){
     abrirCatalogoInicial("todos");
   };
